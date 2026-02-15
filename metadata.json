@@ -1,0 +1,7 @@
+{
+  "name": "Lumina AI - Romantic Image Studio",
+  "description": "A sophisticated image generation and editing suite that uses multiple reference photos to create consistent, high-quality romantic imagery with professional presets and custom prompts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
